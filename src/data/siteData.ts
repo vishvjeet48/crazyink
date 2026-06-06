@@ -1,14 +1,13 @@
 import { IMAGES } from "./images"
 
 export const NAV_LINKS = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Artists", href: "#artists" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Services", href: "#services" },
-  { label: "Reviews", href: "#reviews" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Enter", href: "#home" },
+  { label: "Journey", href: "#journey" },
+  { label: "Works", href: "#gallery" },
+  { label: "Artist", href: "#artists" },
+  { label: "Voices", href: "#reviews" },
+  { label: "Book", href: "#booking" },
+  { label: "Visit", href: "#contact" },
 ] as const
 
 export const WHATSAPP_URL =
@@ -137,36 +136,16 @@ export const TIMELINE = [
   },
 ] as const
 
-export const ARTISTS = [
-  {
-    name: "Artist Ayush",
-    specialization: "Realism & Portrait",
-    experience: 12,
-    image: IMAGES.artists.arjun,
-    instagram: "https://instagram.com",
-  },
-  {
-    name: "Priya Deshpande",
-    specialization: "Japanese & Irezumi",
-    experience: 15,
-    image: IMAGES.artists.priya,
-    instagram: "https://instagram.com",
-  },
-  {
-    name: "Vikram Kulkarni",
-    specialization: "Blackwork & Geometric",
-    experience: 8,
-    image: IMAGES.artists.vikram,
-    instagram: "https://instagram.com",
-  },
-  {
-    name: "Ananya Sharma",
-    specialization: "Fine Line & Watercolor",
-    experience: 10,
-    image: IMAGES.artists.ananya,
-    instagram: "https://instagram.com",
-  },
-] as const
+export const ARTIST = {
+  name: "Artist Ayush",
+  specialization: "Realism & Portrait",
+  experience: 12,
+  image: IMAGES.artists.arjun,
+  instagram: "https://instagram.com",
+  bio: "Twelve years forging stories in ink. Every stroke a deliberate act of creation — from photorealistic portraits to full sleeve masterpieces.",
+} as const
+
+export const ARTISTS = [ARTIST] as const
 
 export const PROCESS_STEPS = [
   { title: "Consultation", description: "Discuss your vision, placement, and expectations with our artists.", icon: "message-circle" },
